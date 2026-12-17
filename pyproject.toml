@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "preflightseeker"
+version = "1.0.0"
+description = "Prompt secret gate: scan/redact/block secrets and Pakistan PII before sending anything to an AI tool"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "CyberBoy50" }]
+keywords = ["security", "secrets", "llm", "redaction", "pakistan", "privacy"]
+dependencies = []
+
+[project.scripts]
+preflightseeker = "preflightseeker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["preflightseeker*"]

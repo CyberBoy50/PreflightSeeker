@@ -1,0 +1,10 @@
+Hi AI, please fix my code. My config is below (ALL VALUES ARE FAKE, for testing only):
+
+OPENAI key: sk-proj-FAKEFAKEFAKEFAKEFAKEFAKE1234
+GitHub token: ghp_FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE12
+password = hunter2fake
+My CNIC is 35202-1234567-1 and mobile 0300-1234567
+IBAN: PK56MEZN0001234567890123
+Email me at test@example.com
+
+Why does my login page fail?
